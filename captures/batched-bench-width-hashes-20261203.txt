@@ -1,0 +1,14 @@
+# SHA-256 read on 2026-12-03, after the run of 2026-10-06. No hash was recorded at run time.
+# Source tree: llama.cpp c06f84160a30c66d7b5a2829ae9b3ea15275cbc3. Binary files dated 2026-10-05, before the run.
+1a6714100178f9cd90995f84f2a6a665007c285a1ea4733ee29eeb9f646b84ab  llama-batched-bench
+309f55660adeda71969dbb7d78b214fe41388daf40dd90a3881bb6cee2aec576  libllama-batched-bench-impl.so
+03f189a33b550d79d98172dc6b7194ea03882ddcefaa1ad66e2285aef453468d  libllama-common.so
+95fb3ea07f13af75342a2d9b05f62bf05ef40f3fa99e0f1fd26441e0fb5667a3  libllama.so
+828c3e30bea27a9bf44cc242769ce8ebe8c0cb4c54140eafd16d4d75c2da1ca8  libggml.so
+f10dbbe5aefea699be96c50a192efaaa8879d45a09491ae3ef5ed989550cf8e7  libggml-base.so
+2480b14a59dd7fb9d709c9458a3554cdf193dbce482bad67444f9261054ae712  libggml-cpu.so
+0e52c474aaff1cbf7370efc46a8b83cbbdd865bebdd3d5e27abb735f3ab0890e  libggml-vulkan.so
+# Model: huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF at ed59f92082b1e93c0e96d60a8b11aab089b52f09, folder IQ3_S.
+# Both hashes equal the LFS hashes Hugging Face lists for that revision.
+4c1eb2ceb4915e1192f4f386021897bde56a97f40a0bb78bb86465e0f7d2aca3  Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00001-of-00002.gguf
+316b46f3a2dbd68c900f43136ab9449f9dcc3725dfd8c794847c204bc161e113  Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00002-of-00002.gguf
