@@ -1,0 +1,33 @@
+[02:00:15Z] window bench start in ~/runlogs/window-20261005/item2-bench-20261006T020015Z; runner md5 1e132d80929482491b5460605e0099dc; presets none
+[02:00:15Z] build under test: ~/llama.cpp-master-c06f84160/build/bin (build 11427, commit c06f84160)
+[02:00:15Z] tools: e10f31f
+[02:00:15Z] command file ~/boxdocs/window-20261005/bench-2.cmds md5 fd4d40cf078ab8bfb1af929c598b8830
+[02:00:15Z] command bb-1: llama-batched-bench -m ~/models/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S/IQ3_S/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00001-of-00002.gguf -c 16384 -npp 512 -ntg 128 -npl 1,4,8,9,12,16 -kvu -fa on -ngl 999
+[02:00:15Z] command bb-2: llama-batched-bench -m ~/models/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S/IQ3_S/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00001-of-00002.gguf -c 16384 -npp 512 -ntg 128 -npl 1,4,8,9,12,16 -kvu -fa on -ngl 999
+[02:00:15Z] command bb-3: llama-batched-bench -m ~/models/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S/IQ3_S/Qwen3.8-Flash-Next-GSQ-RCO-IQ3_S-00001-of-00002.gguf -c 16384 -npp 512 -ntg 128 -npl 1,4,8,9,12,16 -kvu -fa on -ngl 999
+[02:00:15Z] Router stopped
+[02:00:20Z] MemAvailable after stop: 122.26 GiB
+[02:00:20Z] === bench bb-1: llama-batched-bench
+[02:04:38Z] bench bb-1 rc 0
+[02:04:38Z] bb-1: lowest MemAvailable 41.91 GiB
+[02:04:38Z] MemAvailable after the test server: 122.48 GiB
+[02:04:38Z] === bench bb-2: llama-batched-bench
+[02:08:26Z] bench bb-2 rc 0
+[02:08:26Z] bb-2: lowest MemAvailable 41.93 GiB
+[02:08:26Z] MemAvailable after the test server: 122.48 GiB
+[02:08:26Z] === bench bb-3: llama-batched-bench
+[02:12:15Z] bench bb-3 rc 0
+[02:12:15Z] bb-3: lowest MemAvailable 41.94 GiB
+[02:12:15Z] MemAvailable after the test server: 122.50 GiB
+[02:12:15Z] restore: stopping test processes
+[02:12:15Z] MemAvailable after the test server: 122.49 GiB
+id	binary	rc	result
+bb-1	llama-batched-bench	0	B1=28.18 B4=64.75 B8=78.29 B9=28.37 B12=36.65 B16=46.63
+bb-2	llama-batched-bench	0	B1=28.08 B4=64.77 B8=78.20 B9=28.39 B12=36.61 B16=46.71
+bb-3	llama-batched-bench	0	B1=28.32 B4=64.61 B8=78.23 B9=28.33 B12=36.70 B16=46.65
+SHAPE	batched-bench	3 of 3 repeats parsed	cliff at 9 (max tg9 < min tg8): True; scales to 8 (min tg8 > max tg4): True; median tg9/tg8 0.3624
+[02:12:18Z] restore: router-start rc 0: router-start: Router healthy; window for window-bench-item2-bench-20261006T020015Z closed 
+[02:12:31Z] restore: house chat http 200
+[02:12:31Z] restore: health 200, Router active
+[02:12:31Z] faults since window-bench-item2-bench-20261006T020015Z: {"status": "clean", "since": "2026-10-06T02:00:15Z", "rebooted": false, "faults": 0, "lines": []}
+[02:12:31Z] END (exit 0)

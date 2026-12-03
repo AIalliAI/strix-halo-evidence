@@ -1,0 +1,41 @@
+unit now: inactive (waited 240 s)
+22:41:06Z  start                                            GTT   49.37 GiB   MemAvailable   66.61 GiB
+22:41:06Z unload Qwen3.6-35B-A3B-UD-Q5_K_M (now: loaded)
+request http 200 {"success":true}
+22:41:11Z Qwen3.6-35B-A3B-UD-Q5_K_M: unloaded; GTT 0.0 GiB
+22:41:21Z  no model loaded                                  GTT    0.02 GiB   MemAvailable  116.50 GiB
+22:41:21Z load Qwen3-Coder-30B-A3B-Instruct-Q6_K (now: unloaded)
+request http 200 {"success":true}
+22:41:41Z Qwen3-Coder-30B-A3B-Instruct-Q6_K: loaded; GTT 47.3 GiB
+22:41:56Z  Qwen3-Coder-30B-A3B-Instruct-Q6_K loaded         GTT   47.34 GiB   MemAvailable   68.91 GiB
+22:41:56Z unload Qwen3-Coder-30B-A3B-Instruct-Q6_K (now: loaded)
+request http 200 {"success":true}
+22:42:01Z Qwen3-Coder-30B-A3B-Instruct-Q6_K: unloaded; GTT 0.0 GiB
+22:42:11Z  Qwen3-Coder-30B-A3B-Instruct-Q6_K unloaded       GTT    0.02 GiB   MemAvailable  116.56 GiB
+22:42:11Z load Qwen3.8-27B-UD-IQ4_XS (now: unloaded)
+request http 200 {"success":true}
+22:42:21Z Qwen3.8-27B-UD-IQ4_XS: loaded; GTT 18.1 GiB
+22:42:36Z  Qwen3.8-27B-UD-IQ4_XS loaded                     GTT   18.12 GiB   MemAvailable   98.20 GiB
+22:42:36Z unload Qwen3.8-27B-UD-IQ4_XS (now: loaded)
+request http 200 {"success":true}
+22:42:41Z Qwen3.8-27B-UD-IQ4_XS: unloaded; GTT 0.0 GiB
+22:42:52Z  Qwen3.8-27B-UD-IQ4_XS unloaded                   GTT    0.02 GiB   MemAvailable  116.49 GiB
+22:42:52Z load Qwen3-Coder-Next-UD-Q4_K_XL (now: unloaded)
+request http 200 {"success":true}
+22:43:57Z Qwen3-Coder-Next-UD-Q4_K_XL: loaded; GTT 71.9 GiB
+22:44:12Z  Qwen3-Coder-Next-UD-Q4_K_XL loaded               GTT   71.86 GiB   MemAvailable   45.01 GiB
+22:44:12Z unload Qwen3-Coder-Next-UD-Q4_K_XL (now: loaded)
+request http 200 {"success":true}
+22:44:17Z Qwen3-Coder-Next-UD-Q4_K_XL: unloaded; GTT 0.0 GiB
+22:44:27Z  Qwen3-Coder-Next-UD-Q4_K_XL unloaded             GTT    0.02 GiB   MemAvailable  117.33 GiB
+22:44:27Z load Qwen3.6-35B-A3B-UD-Q5_K_M (now: unloaded)
+request http 200 {"success":true}
+22:44:47Z Qwen3.6-35B-A3B-UD-Q5_K_M: loaded; GTT 49.4 GiB
+22:45:02Z  house model back                                 GTT   49.36 GiB   MemAvailable   67.46 GiB
+{"status": "clean", "since": "2026-11-26T22:41:06Z", "rebooted": false, "faults": 0, "lines": []}
+faults exit 0 (0 = none, 1 = faults found, 2 = cannot tell)
+MEASURE DONE
+loader-measure-llamacpp.service: Consumed 2.202s CPU time over 3min 57.060s wall clock time, 24M memory peak.
+after: router pid 2438288 active; folder left: no
+
+[exited with code 0]

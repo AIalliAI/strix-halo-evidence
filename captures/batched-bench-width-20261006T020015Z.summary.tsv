@@ -1,0 +1,5 @@
+id	binary	rc	result
+bb-1	llama-batched-bench	0	B1=28.18 B4=64.75 B8=78.29 B9=28.37 B12=36.65 B16=46.63
+bb-2	llama-batched-bench	0	B1=28.08 B4=64.77 B8=78.20 B9=28.39 B12=36.61 B16=46.71
+bb-3	llama-batched-bench	0	B1=28.32 B4=64.61 B8=78.23 B9=28.33 B12=36.70 B16=46.65
+SHAPE	batched-bench	3 of 3 repeats parsed	cliff at 9 (max tg9 < min tg8): True; scales to 8 (min tg8 > max tg4): True; median tg9/tg8 0.3624
